@@ -1,0 +1,1094 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Priyanshu Thakur | Software Developer &amp; AI/ML Enthusiast</title>
+
+  <!-- SEO Meta Tags -->
+  <meta name="description"
+    content="Personal portfolio of Priyanshu Thakur — B.Tech CSE (AI &amp; ML) student, Aspiring Software Developer, Python &amp; C++ programmer, and Automation Enthusiast from Ramanujganj, Chhattisgarh, India." />
+  <meta name="keywords"
+    content="Priyanshu Thakur, Software Developer, AI ML Portfolio, B.Tech CSE, Python Developer, C++, n8n Automation, Supabase, RAG Agent, Ocean IQ, Hill Cipher, Adas+" />
+  <meta name="author" content="Priyanshu Thakur" />
+  <meta name="robots" content="index, follow" />
+
+  <!-- Open Graph / Social Sharing -->
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Priyanshu Thakur | Software Developer &amp; AI/ML Enthusiast" />
+  <meta property="og:description"
+    content="B.Tech CSE (AI &amp; ML) student passionate about software development, artificial intelligence, and automation. Explore my projects, skills, and journey." />
+  <meta property="og:locale" content="en_IN" />
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Priyanshu Thakur | Software Developer &amp; AI/ML Enthusiast" />
+  <meta name="twitter:description"
+    content="Portfolio of Priyanshu Thakur — Software Development, AI/ML, and Automation projects." />
+
+  <!-- Google Fonts (with graceful system fallbacks) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Space+Grotesk:wght@600;700&display=swap"
+    rel="stylesheet" />
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+  <!-- Skip to main content for keyboard accessibility -->
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+  <!-- Preloader -->
+  <div id="preloader" class="preloader" aria-hidden="true">
+    <div class="preloader-inner">
+      <span class="preloader-logo">&lt;PT /&gt;</span>
+      <div class="preloader-bar"><span class="preloader-progress"></span></div>
+    </div>
+  </div>
+
+  <!-- Custom Cursor (Desktop Only) -->
+  <div id="cursor-dot" class="cursor-dot" aria-hidden="true"></div>
+  <div id="cursor-ring" class="cursor-ring" aria-hidden="true"></div>
+
+  <!-- Ambient Animated Background -->
+  <div class="ambient-bg" aria-hidden="true">
+    <div class="bg-grid"></div>
+    <div class="orb orb-1"></div>
+    <div class="orb orb-2"></div>
+    <div class="orb orb-3"></div>
+  </div>
+
+  <!-- Navigation Header -->
+  <header id="header" class="site-header">
+    <nav class="nav-container" aria-label="Primary Navigation">
+      <a href="#home" class="brand-logo" aria-label="Priyanshu Thakur Home">
+        <span class="brand-bracket">&lt;</span>Priyanshu<span class="brand-accent">.dev</span><span
+          class="brand-bracket">/&gt;</span>
+      </a>
+
+      <button id="nav-toggle" class="nav-toggle" type="button" aria-label="Toggle navigation menu" aria-expanded="false"
+        aria-controls="nav-menu">
+        <span class="hamburger-line"></span>
+        <span class="hamburger-line"></span>
+        <span class="hamburger-line"></span>
+      </button>
+
+      <div id="nav-menu" class="nav-menu">
+        <ul class="nav-list">
+          <li><a href="#home" class="nav-link active">Home</a></li>
+          <li><a href="#about" class="nav-link">About</a></li>
+          <li><a href="#education" class="nav-link">Education</a></li>
+          <li><a href="#skills" class="nav-link">Skills</a></li>
+          <li><a href="#projects" class="nav-link">Projects</a></li>
+          <li><a href="#achievements" class="nav-link">Achievements</a></li>
+          <li><a href="#experience" class="nav-link">Experience</a></li>
+          <li><a href="#resume" class="nav-link">Resume</a></li>
+          <li><a href="#contact" class="nav-link">Contact</a></li>
+        </ul>
+
+        <div class="nav-actions">
+          <button id="theme-toggle" class="icon-btn" type="button" aria-label="Toggle dark and light theme"
+            title="Toggle theme">
+            <!-- Sun Icon (shown in dark mode) -->
+            <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+              stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <circle cx="12" cy="12" r="4"></circle>
+              <path
+                d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41">
+              </path>
+            </svg>
+            <!-- Moon Icon (shown in light mode) -->
+            <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+              stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+            </svg>
+          </button>
+          <a href="https://github.com/tpriyanshu482-sun" target="_blank" rel="noopener noreferrer"
+            class="btn btn-sm btn-outline">
+            <svg viewBox="0 0 24 24" fill="currentColor" class="btn-icon" aria-hidden="true">
+              <path
+                d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0 0 24 12c0-6.63-5.37-12-12-12z" />
+            </svg>
+            GitHub
+          </a>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <main id="main-content">
+    <!-- ==================== A. HERO SECTION ==================== -->
+    <section id="home" class="hero section">
+      <div class="container hero-grid">
+        <div class="hero-content reveal">
+          <div class="status-pill">
+            <span class="status-dot" aria-hidden="true"></span>
+            Open to Software &amp; AI/ML Internships
+          </div>
+
+          <h1 class="hero-title">
+            Hi, I'm <span class="gradient-text">Priyanshu Thakur</span>
+          </h1>
+
+          <p class="hero-subtitle">
+            B.Tech CSE (AI &amp; ML) Student <span class="divider">|</span>
+            <span class="typing-wrapper">
+              <span id="typing-text" class="typing-text">Aspiring Software Developer</span>
+              <span class="typing-cursor" aria-hidden="true">|</span>
+            </span>
+          </p>
+
+          <p class="hero-description">
+            I am an enthusiastic computer science student from Ramanujganj, Chhattisgarh, passionate about software
+            development, artificial intelligence, and automation. I enjoy learning new technologies, solving problems,
+            and building practical projects to gain real-world industry experience.
+          </p>
+
+          <div class="hero-cta">
+            <a href="#projects" class="btn btn-primary">
+              <span>View My Projects</span>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" class="btn-icon"
+                aria-hidden="true">
+                <path d="M5 12h14M12 5l7 7-7 7" />
+              </svg>
+            </a>
+            <a href="#resume" class="btn btn-secondary">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" class="btn-icon"
+                aria-hidden="true">
+                <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4M7 10l5 5 5-5M12 15V3" />
+              </svg>
+              <span>Download Resume</span>
+            </a>
+          </div>
+
+          <div class="hero-socials">
+            <a href="https://github.com/tpriyanshu482-sun" target="_blank" rel="noopener noreferrer" class="social-pill"
+              aria-label="GitHub Profile">
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path
+                  d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0 0 24 12c0-6.63-5.37-12-12-12z" />
+              </svg>
+              <span>GitHub</span>
+            </a>
+            <a href="https://www.linkedin.com/in/priyanshu-thakur-762b89282" target="_blank" rel="noopener noreferrer"
+              class="social-pill" aria-label="LinkedIn Profile">
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path
+                  d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 0 1-2.063-2.065 2.064 2.064 0 1 1 2.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z" />
+              </svg>
+              <span>LinkedIn</span>
+            </a>
+            <span class="location-pill">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z" />
+                <circle cx="12" cy="10" r="3" />
+              </svg>
+              Ramanujganj, Chhattisgarh, India
+            </span>
+          </div>
+        </div>
+
+        <div class="hero-visual reveal">
+          <div class="profile-card glass-card">
+            <div class="profile-ring" aria-hidden="true"></div>
+            <!-- REPLACE: Replace src="assets/profile-placeholder.svg" with your actual profile photo (e.g., assets/profile.jpg) -->
+            <img src="assets/profile-placeholder.svg" alt="Priyanshu Thakur — Profile Photo Placeholder"
+              class="profile-img" width="360" height="360" />
+            <div class="floating-badge badge-top">
+              <span class="mono-tag">AI &amp; ML</span>
+              <span>B.Tech CSE</span>
+            </div>
+            <div class="floating-badge badge-bottom">
+              <span class="mono-tag">&lt;/&gt;</span>
+              <span>Python &bull; C++ &bull; n8n</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <a href="#about" class="scroll-indicator" aria-label="Scroll to About section">
+        <span class="mouse-icon"><span class="mouse-wheel"></span></span>
+        <span class="scroll-text">Scroll</span>
+      </a>
+    </section>
+
+    <!-- ==================== B. ABOUT ME & LEARNING JOURNEY ==================== -->
+    <section id="about" class="section">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">01. About Me</span>
+          <h2 class="section-title">Building Foundations in <span class="gradient-text">Code &amp; Intelligence</span>
+          </h2>
+        </div>
+
+        <div class="about-grid">
+          <div class="about-card glass-card reveal">
+            <h3>Who I Am</h3>
+            <p>
+              I am <strong>Priyanshu Thakur</strong>, an undergraduate student pursuing a <strong>B.Tech in Computer
+                Science and Engineering (Artificial Intelligence &amp; Machine Learning)</strong>, hailing from
+              Ramanujganj, Chhattisgarh, India.
+            </p>
+            <p>
+              My curiosity for how software systems work and how intelligent algorithms solve real-world problems led me
+              to explore programming in <strong>C++</strong> and <strong>Python</strong>, database systems like
+              <strong>SQL</strong> and <strong>Supabase</strong>, and workflow automation using <strong>n8n</strong>.
+            </p>
+            <p>
+              Whether I am implementing matrix-based cryptography, building Retrieval-Augmented Generation (RAG)
+              pipelines, or collaborating under pressure at hackathons like <strong>Shankara Global Hackathon
+                2026</strong>, I focus on writing clean code, learning continuously, and turning ideas into working
+              solutions.
+            </p>
+
+            <!-- Verified Statistics (Only verified information) -->
+            <div class="stats-row" aria-label="Verified Portfolio Highlights">
+              <div class="stat-box">
+                <span class="stat-value">4</span>
+                <span class="stat-label">Featured Projects</span>
+              </div>
+              <div class="stat-box">
+                <span class="stat-value">12</span>
+                <span class="stat-label">Core Technologies</span>
+              </div>
+              <div class="stat-box">
+                <span class="stat-value">2</span>
+                <span class="stat-label">Hackathon Eval Rounds</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Learning Journey -->
+          <div class="journey-card glass-card reveal">
+            <h3>My Learning Journey</h3>
+            <div class="journey-steps">
+              <div class="journey-step">
+                <span class="journey-marker">01</span>
+                <div>
+                  <h4>Programming &amp; Problem Solving</h4>
+                  <p>Built core logic with C++ and Python while practicing Data Structures and Algorithms (DSA) for
+                    structured problem-solving.</p>
+                </div>
+              </div>
+              <div class="journey-step">
+                <span class="journey-marker">02</span>
+                <div>
+                  <h4>Web &amp; Database Foundations</h4>
+                  <p>Learned HTML, CSS, JavaScript, SQL, DBMS concepts, and Supabase to create interactive interfaces
+                    backed by structured data.</p>
+                </div>
+              </div>
+              <div class="journey-step">
+                <span class="journey-marker">03</span>
+                <div>
+                  <h4>AI/ML &amp; Automation</h4>
+                  <p>Exploring AI/ML fundamentals, RAG architectures, and n8n workflow automation to build practical,
+                    intelligent applications.</p>
+                </div>
+              </div>
+              <div class="journey-step">
+                <span class="journey-marker">04</span>
+                <div>
+                  <h4>Hackathons &amp; Real-World Readiness</h4>
+                  <p>Applying teamwork and rapid prototyping in events like Shankara Global Hackathon 2026 while
+                    preparing for industry internships.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== C. EDUCATION ==================== -->
+    <section id="education" class="section">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">02. Education</span>
+          <h2 class="section-title">Academic <span class="gradient-text">Background</span></h2>
+        </div>
+
+        <div class="timeline">
+          <article class="timeline-item reveal">
+            <div class="timeline-dot" aria-hidden="true"></div>
+            <div class="timeline-content glass-card">
+              <div class="timeline-header">
+                <span class="timeline-badge badge-active">Currently Pursuing</span>
+                <span class="timeline-date">Present</span>
+              </div>
+              <h3>B.Tech in Computer Science &amp; Engineering (AI &amp; ML)</h3>
+              <!-- REPLACE: Add your university/college name below -->
+              <p class="timeline-org">Specialization: Artificial Intelligence &amp; Machine Learning</p>
+              <p class="timeline-desc">
+                Focusing on core computer science subjects including Data Structures &amp; Algorithms, Database
+                Management Systems (DBMS), Software Engineering, and AI/ML fundamentals.
+              </p>
+            </div>
+          </article>
+
+          <article class="timeline-item reveal">
+            <div class="timeline-dot" aria-hidden="true"></div>
+            <div class="timeline-content glass-card">
+              <div class="timeline-header">
+                <span class="timeline-badge">Senior Secondary</span>
+                <span class="timeline-date">2025</span>
+              </div>
+              <h3>Class 12 (Higher Secondary)</h3>
+              <p class="timeline-org">Score: 57%</p>
+              <p class="timeline-desc">
+                Completed higher secondary education in 2025, transitioning into undergraduate engineering studies in
+                Computer Science (AI &amp; ML).
+              </p>
+            </div>
+          </article>
+
+          <article class="timeline-item reveal">
+            <div class="timeline-dot" aria-hidden="true"></div>
+            <div class="timeline-content glass-card">
+              <div class="timeline-header">
+                <span class="timeline-badge">Secondary</span>
+                <span class="timeline-date">2023</span>
+              </div>
+              <h3>Class 10 (High School)</h3>
+              <p class="timeline-org">Score: 83.5%</p>
+              <p class="timeline-desc">
+                Completed secondary schooling in 2023 with 83.5%, establishing a strong academic base in mathematics and
+                science.
+              </p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== D. TECHNICAL SKILLS ==================== -->
+    <section id="skills" class="section">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">03. Technical Skills</span>
+          <h2 class="section-title">Tools &amp; <span class="gradient-text">Technologies</span></h2>
+          <p class="section-subtitle">
+            An honest overview of the languages, databases, web technologies, and automation tools I work with and
+            continue to strengthen.
+          </p>
+        </div>
+
+        <div class="skills-categories">
+          <!-- Category 1: Programming Languages & Core CS -->
+          <div class="skill-category glass-card reveal">
+            <div class="category-header">
+              <span class="category-icon" aria-hidden="true">{ }</span>
+              <h3>Programming Languages</h3>
+            </div>
+            <div class="skill-list">
+              <!-- Editable skill item: adjust data-level (1-5) or label as needed -->
+              <div class="skill-item" data-level="4">
+                <div class="skill-meta">
+                  <span class="skill-name">Python</span>
+                  <span class="skill-tag">AI/ML &amp; Scripting</span>
+                </div>
+                <div class="skill-meter" aria-label="Skill indicator">
+                  <span class="meter-seg active"></span><span class="meter-seg active"></span><span
+                    class="meter-seg active"></span><span class="meter-seg active"></span><span
+                    class="meter-seg"></span>
+                </div>
+              </div>
+
+              <div class="skill-item" data-level="4">
+                <div class="skill-meta">
+                  <span class="skill-name">C++</span>
+                  <span class="skill-tag">Core &amp; Algorithms</span>
+                </div>
+                <div class="skill-meter" aria-label="Skill indicator">
+                  <span class="meter-seg active"></span><span class="meter-seg active"></span><span
+                    class="meter-seg active"></span><span class="meter-seg active"></span><span
+                    class="meter-seg"></span>
+                </div>
+              </div>
+
+              <div class="skill-item" data-level="3">
+                <div class="skill-meta">
+                  <span class="skill-name">Data Structures &amp; Algorithms (DSA)</span>
+                  <span class="skill-tag">Problem Solving</span>
+                </div>
+                <div class="skill-meter" aria-label="Skill indicator">
+                  <span class="meter-seg active"></span><span class="meter-seg active"></span><span
+                    class="meter-seg active"></span><span class="meter-seg"></span><span class="meter-seg"></span>
+                </div>
+              </div>
+
+              <div class="skill-item" data-level="3">
+                <div class="skill-meta">
+                  <span class="skill-name">JavaScript</span>
+                  <span class="skill-tag">Interactive Logic</span>
+                </div>
+                <div class="skill-meter" aria-label="Skill indicator">
+                  <span class="meter-seg active"></span><span class="meter-seg active"></span><span
+                    class="meter-seg active"></span><span class="meter-seg"></span><span class="meter-seg"></span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Category 2: Database Management -->
+          <div class="skill-category glass-card reveal">
+            <div class="category-header">
+              <span class="category-icon" aria-hidden="true">DB</span>
+              <h3>Database Management</h3>
+            </div>
+            <div class="skill-list">
+              <div class="skill-item" data-level="3">
+                <div class="skill-meta">
+                  <span class="skill-name">SQL</span>
+                  <span class="skill-tag">Queries &amp; Schemas</span>
+                </div>
+                <div class="skill-meter">
+                  <span class="meter-seg active"></span><span class="meter-seg active"></span><span
+                    class="meter-seg active"></span><span class="meter-seg"></span><span class="meter-seg"></span>
+                </div>
+              </div>
+
+              <div class="skill-item" data-level="3">
+                <div class="skill-meta">
+                  <span class="skill-name">DBMS</span>
+                  <span class="skill-tag">Relational Concepts</span>
+                </div>
+                <div class="skill-meter">
+                  <span class="meter-seg active"></span><span class="meter-seg active"></span><span
+                    class="meter-seg active"></span><span class="meter-seg"></span><span class="meter-seg"></span>
+                </div>
+              </div>
+
+              <div class="skill-item" data-level="3">
+                <div class="skill-meta">
+                  <span class="skill-name">Supabase</span>
+                  <span class="skill-tag">Backend &amp; Auth</span>
+                </div>
+                <div class="skill-meter">
+                  <span class="meter-seg active"></span><span class="meter-seg active"></span><span
+                    class="meter-seg active"></span><span class="meter-seg"></span><span class="meter-seg"></span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Category 3: Web Development -->
+          <div class="skill-category glass-card reveal">
+            <div class="category-header">
+              <span class="category-icon" aria-hidden="true">&lt;/&gt;</span>
+              <h3>Web Development</h3>
+            </div>
+            <div class="skill-list">
+              <div class="skill-item" data-level="4">
+                <div class="skill-meta">
+                  <span class="skill-name">HTML5</span>
+                  <span class="skill-tag">Semantic Markup</span>
+                </div>
+                <div class="skill-meter">
+                  <span class="meter-seg active"></span><span class="meter-seg active"></span><span
+                    class="meter-seg active"></span><span class="meter-seg active"></span><span
+                    class="meter-seg"></span>
+                </div>
+              </div>
+
+              <div class="skill-item" data-level="4">
+                <div class="skill-meta">
+                  <span class="skill-name">CSS3</span>
+                  <span class="skill-tag">Responsive UI</span>
+                </div>
+                <div class="skill-meter">
+                  <span class="meter-seg active"></span><span class="meter-seg active"></span><span
+                    class="meter-seg active"></span><span class="meter-seg active"></span><span
+                    class="meter-seg"></span>
+                </div>
+              </div>
+
+              <div class="skill-item" data-level="3">
+                <div class="skill-meta">
+                  <span class="skill-name">JavaScript (ES6+)</span>
+                  <span class="skill-tag">DOM &amp; Events</span>
+                </div>
+                <div class="skill-meter">
+                  <span class="meter-seg active"></span><span class="meter-seg active"></span><span
+                    class="meter-seg active"></span><span class="meter-seg"></span><span class="meter-seg"></span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Category 4: Automation & AI/ML -->
+          <div class="skill-category glass-card reveal">
+            <div class="category-header">
+              <span class="category-icon" aria-hidden="true">AI</span>
+              <h3>Automation &amp; AI/ML</h3>
+            </div>
+            <div class="skill-list">
+              <div class="skill-item" data-level="3">
+                <div class="skill-meta">
+                  <span class="skill-name">n8n Automation</span>
+                  <span class="skill-tag">Workflow Pipelines</span>
+                </div>
+                <div class="skill-meter">
+                  <span class="meter-seg active"></span><span class="meter-seg active"></span><span
+                    class="meter-seg active"></span><span class="meter-seg"></span><span class="meter-seg"></span>
+                </div>
+              </div>
+
+              <div class="skill-item" data-level="3">
+                <div class="skill-meta">
+                  <span class="skill-name">AI/ML Fundamentals</span>
+                  <span class="skill-tag">Models &amp; RAG</span>
+                </div>
+                <div class="skill-meter">
+                  <span class="meter-seg active"></span><span class="meter-seg active"></span><span
+                    class="meter-seg active"></span><span class="meter-seg"></span><span class="meter-seg"></span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Category 5: Productivity Tools -->
+          <div class="skill-category glass-card reveal">
+            <div class="category-header">
+              <span class="category-icon" aria-hidden="true">XL</span>
+              <h3>Productivity Tools</h3>
+            </div>
+            <div class="skill-list">
+              <div class="skill-item" data-level="4">
+                <div class="skill-meta">
+                  <span class="skill-name">Microsoft Excel</span>
+                  <span class="skill-tag">Data &amp; Analysis</span>
+                </div>
+                <div class="skill-meter">
+                  <span class="meter-seg active"></span><span class="meter-seg active"></span><span
+                    class="meter-seg active"></span><span class="meter-seg active"></span><span
+                    class="meter-seg"></span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== E. MY PROJECTS ==================== -->
+    <section id="projects" class="section">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">04. My Projects</span>
+          <h2 class="section-title">Featured <span class="gradient-text">Work</span></h2>
+          <p class="section-subtitle">
+            Practical projects spanning cryptography, AI/data exploration, retrieval-augmented generation, and hackathon
+            prototyping.
+          </p>
+        </div>
+
+        <!-- Project Filter Buttons -->
+        <div class="project-filters reveal" role="group" aria-label="Filter projects by technology">
+          <button class="filter-btn active" type="button" data-filter="all">All Projects</button>
+          <button class="filter-btn" type="button" data-filter="ai">AI &amp; Data</button>
+          <button class="filter-btn" type="button" data-filter="cpp">C++</button>
+          <button class="filter-btn" type="button" data-filter="hackathon">Hackathon</button>
+        </div>
+
+        <!--
+          HOW TO ADD MORE PROJECTS:
+          Copy any <article class="project-card ..."> block below, update data-category (space-separated tags: ai, cpp, hackathon, web),
+          and replace the title, description, tags, and GitHub link.
+        -->
+        <div class="projects-grid">
+          <!-- Project 1: Hill Cipher Encryption -->
+          <article class="project-card glass-card reveal" data-category="cpp">
+            <div class="project-top">
+              <span class="project-folder" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <rect x="3" y="11" width="18" height="11" rx="2" />
+                  <path d="M7 11V7a5 5 0 0 1 10 0v4" />
+                </svg>
+              </span>
+              <span class="project-type">Cryptography</span>
+            </div>
+            <h3 class="project-title">Hill Cipher Encryption</h3>
+            <p class="project-desc">
+              A classical cryptography project implemented in C++ demonstrating polygraphic substitution using linear
+              algebra, modular arithmetic, and matrix-based encryption and decryption.
+            </p>
+            <ul class="project-tags">
+              <li>C++</li>
+              <li>Matrix Math</li>
+              <li>Cryptography</li>
+              <li>DSA</li>
+            </ul>
+            <div class="project-links">
+              <!-- REPLACE: Update href with the exact repository URL when published -->
+              <a href="https://github.com/tpriyanshu482-sun" target="_blank" rel="noopener noreferrer"
+                class="btn btn-sm btn-outline">
+                <svg viewBox="0 0 24 24" fill="currentColor" class="btn-icon" aria-hidden="true">
+                  <path
+                    d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0 0 24 12c0-6.63-5.37-12-12-12z" />
+                </svg>
+                View on GitHub
+              </a>
+            </div>
+          </article>
+
+          <!-- Project 2: Ocean IQ -->
+          <article class="project-card glass-card reveal" data-category="ai">
+            <div class="project-top">
+              <span class="project-folder" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M2 12c2-3 4-3 6 0s4 3 6 0 4-3 6 0" />
+                  <path d="M2 17c2-3 4-3 6 0s4 3 6 0 4-3 6 0" />
+                  <circle cx="12" cy="6" r="2" />
+                </svg>
+              </span>
+              <span class="project-type">AI &amp; Data</span>
+            </div>
+            <h3 class="project-title">Ocean IQ</h3>
+            <p class="project-desc">
+              An ocean-data-focused AI and data-oriented project designed to organize, analyze, and surface actionable
+              insights from marine and oceanographic datasets.
+            </p>
+            <ul class="project-tags">
+              <li>Python</li>
+              <li>AI / ML</li>
+              <li>Data Analysis</li>
+              <li>SQL</li>
+            </ul>
+            <div class="project-links">
+              <!-- REPLACE: Update href with the exact repository URL when published -->
+              <a href="https://github.com/tpriyanshu482-sun" target="_blank" rel="noopener noreferrer"
+                class="btn btn-sm btn-outline">
+                <svg viewBox="0 0 24 24" fill="currentColor" class="btn-icon" aria-hidden="true">
+                  <path
+                    d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0 0 24 12c0-6.63-5.37-12-12-12z" />
+                </svg>
+                View on GitHub
+              </a>
+            </div>
+          </article>
+
+          <!-- Project 3: Adas+ -->
+          <article class="project-card glass-card reveal" data-category="hackathon ai">
+            <div class="project-top">
+              <span class="project-folder" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2" />
+                </svg>
+              </span>
+              <span class="project-type">Hackathon Project</span>
+            </div>
+            <h3 class="project-title">Adas+</h3>
+            <p class="project-desc">
+              Developed for Shankara Global Hackathon 2026, showcasing collaborative teamwork, rapid innovation, and
+              structured problem-solving across two evaluation rounds and a live presentation.
+            </p>
+            <ul class="project-tags">
+              <li>Hackathon 2026</li>
+              <li>Teamwork</li>
+              <li>Innovation</li>
+              <li>Problem Solving</li>
+            </ul>
+            <div class="project-links">
+              <!-- REPLACE: Update href with the exact repository URL when published -->
+              <a href="https://github.com/tpriyanshu482-sun" target="_blank" rel="noopener noreferrer"
+                class="btn btn-sm btn-outline">
+                <svg viewBox="0 0 24 24" fill="currentColor" class="btn-icon" aria-hidden="true">
+                  <path
+                    d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0 0 24 12c0-6.63-5.37-12-12-12z" />
+                </svg>
+                View on GitHub
+              </a>
+            </div>
+          </article>
+
+          <!-- Project 4: RAG Agent -->
+          <article class="project-card glass-card reveal" data-category="ai">
+            <div class="project-top">
+              <span class="project-folder" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M12 2a4 4 0 0 1 4 4v2a4 4 0 0 1-8 0V6a4 4 0 0 1 4-4z" />
+                  <path d="M16 14H8a4 4 0 0 0-4 4v2h16v-2a4 4 0 0 0-4-4z" />
+                </svg>
+              </span>
+              <span class="project-type">Generative AI</span>
+            </div>
+            <h3 class="project-title">RAG Agent</h3>
+            <p class="project-desc">
+              An AI-powered Retrieval-Augmented Generation project focused on grounded knowledge retrieval and
+              intelligent, context-aware question-answering capabilities.
+            </p>
+            <ul class="project-tags">
+              <li>Python</li>
+              <li>RAG</li>
+              <li>AI/ML</li>
+              <li>Automation</li>
+            </ul>
+            <div class="project-links">
+              <!-- REPLACE: Update href with the exact repository URL when published -->
+              <a href="https://github.com/tpriyanshu482-sun" target="_blank" rel="noopener noreferrer"
+                class="btn btn-sm btn-outline">
+                <svg viewBox="0 0 24 24" fill="currentColor" class="btn-icon" aria-hidden="true">
+                  <path
+                    d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0 0 24 12c0-6.63-5.37-12-12-12z" />
+                </svg>
+                View on GitHub
+              </a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== F. CERTIFICATIONS & ACHIEVEMENTS ==================== -->
+    <section id="achievements" class="section">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">05. Certifications &amp; Achievements</span>
+          <h2 class="section-title">Milestones &amp; <span class="gradient-text">Recognition</span></h2>
+        </div>
+
+        <div class="achievements-grid">
+          <article class="achievement-card glass-card reveal">
+            <div class="achievement-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M6 9H4.5a2.5 2.5 0 0 1 0-5H6" />
+                <path d="M18 9h1.5a2.5 2.5 0 0 0 0-5H18" />
+                <path d="M4 22h16" />
+                <path d="M10 14.66V17c0 .55-.47.98-.97 1.21C7.85 18.75 7 20.24 7 22" />
+                <path d="M14 14.66V17c0 .55.47.98.97 1.21C16.15 18.75 17 20.24 17 22" />
+                <path d="M18 2H6v7a6 6 0 0 0 12 0V2Z" />
+              </svg>
+            </div>
+            <div>
+              <span class="achievement-meta">Hackathon &bull; 2026</span>
+              <h3>Shankara Global Hackathon 2026</h3>
+              <p>
+                Participated and successfully completed <strong>two evaluation rounds</strong> along with the formal
+                <strong>project presentation</strong> for <em>Adas+</em>, demonstrating teamwork, rapid prototyping, and
+                technical pitching.
+              </p>
+            </div>
+          </article>
+
+          <article class="achievement-card glass-card reveal">
+            <div class="achievement-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <circle cx="12" cy="8" r="6" />
+                <path d="M15.477 12.89 17 22l-5-3-5 3 1.523-9.11" />
+              </svg>
+            </div>
+            <div>
+              <span class="achievement-meta">Certification / Activity</span>
+              <h3>C-CAT Certification / Activity</h3>
+              <p>
+                Completed C-CAT certification/activity, strengthening technical aptitude and foundational computing
+                readiness.
+              </p>
+              <!-- REPLACE: Add certificate link or credential ID if available -->
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== G. EXPERIENCE ==================== -->
+    <section id="experience" class="section">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">06. Experience</span>
+          <h2 class="section-title">Internships &amp; <span class="gradient-text">Experience</span></h2>
+          <p class="section-subtitle">
+            Currently seeking software development and AI/ML internship opportunities. Below is an editable timeline
+            template ready for upcoming roles.
+          </p>
+        </div>
+
+        <div class="timeline">
+          <!-- REPLACE: Update this editable template card with your actual internship details when completed -->
+          <article class="timeline-item reveal">
+            <div class="timeline-dot" aria-hidden="true"></div>
+            <div class="timeline-content glass-card editable-template">
+              <div class="timeline-header">
+                <span class="timeline-badge badge-template">Editable Internship Slot</span>
+                <span class="timeline-date">[Month Year – Month Year]</span>
+              </div>
+              <h3>[Internship Role Title — e.g., Software Developer Intern]</h3>
+              <p class="timeline-org">[Company / Organization Name &bull; Location / Remote]</p>
+              <p class="timeline-desc">
+                [Replace this placeholder with your real internship responsibilities, technologies used, and measurable
+                contributions. No invented experience is listed here.]
+              </p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== H. RESUME ==================== -->
+    <section id="resume" class="section">
+      <div class="container">
+        <div class="resume-banner glass-card reveal">
+          <div class="resume-info">
+            <span class="section-tag">07. Resume</span>
+            <h2 class="section-title">My <span class="gradient-text">Resume</span></h2>
+            <p>
+              View a quick summary of my qualifications or download the PDF version.
+              <span class="placeholder-note">Note: Replace <code>assets/Priyanshu_Thakur_Resume.pdf</code> with your
+                actual PDF resume before deploying.</span>
+            </p>
+            <div class="resume-actions">
+              <!-- REPLACE: Place your PDF at assets/Priyanshu_Thakur_Resume.pdf -->
+              <a href="assets/Priyanshu_Thakur_Resume.pdf" download="Priyanshu_Thakur_Resume.pdf"
+                id="download-resume-btn" class="btn btn-primary">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" class="btn-icon"
+                  aria-hidden="true">
+                  <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4M7 10l5 5 5-5M12 15V3" />
+                </svg>
+                Download Resume (PDF)
+              </a>
+              <button type="button" id="view-resume-btn" class="btn btn-secondary">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" class="btn-icon"
+                  aria-hidden="true">
+                  <path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z" />
+                  <circle cx="12" cy="12" r="3" />
+                </svg>
+                View Resume
+              </button>
+            </div>
+          </div>
+
+          <div class="resume-preview-card" aria-hidden="true">
+            <div class="resume-doc-line w-60"></div>
+            <div class="resume-doc-line w-40"></div>
+            <div class="resume-doc-divider"></div>
+            <div class="resume-doc-line w-90"></div>
+            <div class="resume-doc-line w-80"></div>
+            <div class="resume-doc-line w-70"></div>
+            <div class="resume-doc-divider"></div>
+            <div class="resume-doc-line w-50"></div>
+            <div class="resume-doc-line w-85"></div>
+            <span class="resume-doc-badge">PDF</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== I. CONTACT ME ==================== -->
+    <section id="contact" class="section">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">08. Contact Me</span>
+          <h2 class="section-title">Let's <span class="gradient-text">Connect</span></h2>
+          <p class="section-subtitle">
+            Interested in discussing internships, software projects, or AI/ML collaborations? Feel free to reach out.
+          </p>
+        </div>
+
+        <div class="contact-grid">
+          <!-- Contact Details -->
+          <div class="contact-info glass-card reveal">
+            <h3>Contact Information</h3>
+            <p class="contact-intro">
+              I am actively looking for internship opportunities in Software Development, Python, and AI/ML.
+            </p>
+
+            <ul class="contact-list">
+              <li>
+                <span class="contact-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <rect x="2" y="4" width="20" height="16" rx="2" />
+                    <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7" />
+                  </svg>
+                </span>
+                <div>
+                  <span class="contact-label">Email (Placeholder — Replace with yours)</span>
+                  <!-- REPLACE: Replace your.email@example.com with your real email address -->
+                  <a href="mailto:your.email@example.com" class="contact-value">your.email@example.com</a>
+                </div>
+              </li>
+
+              <li>
+                <span class="contact-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="currentColor">
+                    <path
+                      d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 0 1-2.063-2.065 2.064 2.064 0 1 1 2.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z" />
+                  </svg>
+                </span>
+                <div>
+                  <span class="contact-label">LinkedIn</span>
+                  <a href="https://www.linkedin.com/in/priyanshu-thakur-762b89282" target="_blank"
+                    rel="noopener noreferrer" class="contact-value">linkedin.com/in/priyanshu-thakur-762b89282</a>
+                </div>
+              </li>
+
+              <li>
+                <span class="contact-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="currentColor">
+                    <path
+                      d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0 0 24 12c0-6.63-5.37-12-12-12z" />
+                  </svg>
+                </span>
+                <div>
+                  <span class="contact-label">GitHub</span>
+                  <a href="https://github.com/tpriyanshu482-sun" target="_blank" rel="noopener noreferrer"
+                    class="contact-value">github.com/tpriyanshu482-sun</a>
+                </div>
+              </li>
+
+              <li>
+                <span class="contact-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z" />
+                    <circle cx="12" cy="10" r="3" />
+                  </svg>
+                </span>
+                <div>
+                  <span class="contact-label">Location</span>
+                  <span class="contact-value">Ramanujganj, Chhattisgarh, India</span>
+                </div>
+              </li>
+            </ul>
+          </div>
+
+          <!-- Contact Form -->
+          <form id="contact-form" class="contact-form glass-card reveal" novalidate>
+            <h3>Send a Message</h3>
+            <div class="form-row">
+              <div class="form-group">
+                <label for="contact-name">Your Name</label>
+                <input type="text" id="contact-name" name="name" placeholder="e.g., Rahul Sharma" required
+                  minlength="2" />
+                <span class="field-error" id="error-name"></span>
+              </div>
+              <div class="form-group">
+                <label for="contact-email">Your Email</label>
+                <input type="email" id="contact-email" name="email" placeholder="you@example.com" required />
+                <span class="field-error" id="error-email"></span>
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label for="contact-subject">Subject</label>
+              <input type="text" id="contact-subject" name="subject"
+                placeholder="Internship Opportunity / Project Collaboration" required minlength="3" />
+              <span class="field-error" id="error-subject"></span>
+            </div>
+
+            <div class="form-group">
+              <label for="contact-message">Message</label>
+              <textarea id="contact-message" name="message" rows="5" placeholder="Write your message here..." required
+                minlength="10"></textarea>
+              <span class="field-error" id="error-message"></span>
+            </div>
+
+            <button type="submit" class="btn btn-primary btn-full">
+              <span>Validate &amp; Prepare Message</span>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" class="btn-icon"
+                aria-hidden="true">
+                <path d="m22 2-7 20-4-9-9-4Z" />
+                <path d="M22 2 11 13" />
+              </svg>
+            </button>
+
+            <div id="form-status" class="form-status" role="status" aria-live="polite"></div>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Resume Preview Modal -->
+  <div id="resume-modal" class="modal" role="dialog" aria-modal="true" aria-labelledby="resume-modal-title" hidden>
+    <div class="modal-backdrop" id="modal-backdrop"></div>
+    <div class="modal-dialog glass-card">
+      <div class="modal-header">
+        <h3 id="resume-modal-title">Resume Preview — Priyanshu Thakur</h3>
+        <button type="button" id="close-modal-btn" class="icon-btn" aria-label="Close resume preview">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M18 6 6 18M6 6l12 12" />
+          </svg>
+        </button>
+      </div>
+      <div class="modal-body">
+        <div class="resume-sheet">
+          <div class="resume-sheet-header">
+            <h4>Priyanshu Thakur</h4>
+            <p>B.Tech CSE (AI &amp; ML) Student | Aspiring Software Developer | AI/ML Enthusiast</p>
+            <p class="resume-sheet-meta">Ramanujganj, Chhattisgarh, India &bull; GitHub: tpriyanshu482-sun</p>
+          </div>
+          <div class="resume-sheet-section">
+            <h5>Career Objective</h5>
+            <p>Enthusiastic computer science student passionate about software development, artificial intelligence, and
+              automation. Seeking opportunities to improve technical skills and gain real-world industry experience.</p>
+          </div>
+          <div class="resume-sheet-section">
+            <h5>Education</h5>
+            <ul>
+              <li><strong>B.Tech CSE (AI &amp; ML)</strong> — Currently Pursuing</li>
+              <li><strong>Class 12</strong> — 57% (2025)</li>
+              <li><strong>Class 10</strong> — 83.5% (2023)</li>
+            </ul>
+          </div>
+          <div class="resume-sheet-section">
+            <h5>Technical Skills</h5>
+            <p>Python, C++, SQL, DBMS, DSA, HTML, CSS, JavaScript, Microsoft Excel, Supabase, n8n Automation, AI/ML
+              Fundamentals</p>
+          </div>
+          <div class="resume-sheet-section">
+            <h5>Projects</h5>
+            <ul>
+              <li><strong>Hill Cipher Encryption:</strong> Matrix-based encryption &amp; decryption implemented in C++.
+              </li>
+              <li><strong>Ocean IQ:</strong> Ocean-data-focused AI/data-oriented project.</li>
+              <li><strong>Adas+:</strong> Shankara Global Hackathon 2026 project.</li>
+              <li><strong>RAG Agent:</strong> AI-powered Retrieval-Augmented Generation Q&amp;A system.</li>
+            </ul>
+          </div>
+          <div class="resume-sheet-section">
+            <h5>Certifications &amp; Achievements</h5>
+            <ul>
+              <li>Shankara Global Hackathon 2026 — Completed two evaluation rounds and project presentation.</li>
+              <li>C-CAT Certification / Activity.</li>
+            </ul>
+          </div>
+        </div>
+        <p class="placeholder-note modal-note">
+          Tip: Add your formatted PDF at <code>assets/Priyanshu_Thakur_Resume.pdf</code> so the Download button serves
+          your official resume file.
+        </p>
+      </div>
+    </div>
+  </div>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <span class="brand-logo">&lt;Priyanshu<span class="brand-accent">.dev</span>/&gt;</span>
+        <p>Built with HTML5, CSS3 &amp; Vanilla JavaScript. Hosted on GitHub Pages.</p>
+      </div>
+      <div class="footer-links">
+        <a href="#home">Home</a>
+        <a href="#projects">Projects</a>
+        <a href="#skills">Skills</a>
+        <a href="#contact">Contact</a>
+      </div>
+      <p class="footer-copy">&copy; <span id="current-year">2026</span> Priyanshu Thakur. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <!-- Back to Top Button -->
+  <button id="back-to-top" class="back-to-top" type="button" aria-label="Back to top" title="Back to top">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true">
+      <path d="M18 15l-6-6-6 6" />
+    </svg>
+  </button>
+
+  <script src="script.js"></script>
+</body>
+
+</html>
